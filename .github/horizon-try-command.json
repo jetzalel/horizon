@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "cargo",
+    "test",
+    "--workspace",
+    "--locked",
+    "--jobs",
+    "2",
+    "--no-fail-fast"
+  ],
+  "cwd": ".",
+  "nonce": "4a68c02b396be484c6dee31199c2ef9a"
+}
