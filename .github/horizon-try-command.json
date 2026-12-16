@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "cargo",
+    "clippy",
+    "--locked",
+    "-p",
+    "horizon-protocol",
+    "-p",
+    "horizon-client",
+    "-p",
+    "horizon-mod-api",
+    "-p",
+    "horizon-mod-vocab",
+    "--lib",
+    "--tests"
+  ],
+  "cwd": ".",
+  "nonce": "c352ab243e0ac9266cb49f0a8ceb4f3c"
+}
