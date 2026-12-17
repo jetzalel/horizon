@@ -1,0 +1,9 @@
+{
+  "argv": [
+    "bash",
+    "-c",
+    "sudo fallocate -l 16G /mnt/hz-swap && sudo chmod 600 /mnt/hz-swap && sudo mkswap /mnt/hz-swap && sudo swapon /mnt/hz-swap; free -h; df -h / /mnt; sudo apt-get install -y libxkbcommon-x11-dev libwayland-dev libx11-xcb-dev libfontconfig-dev libvulkan-dev && CARGO_BUILD_JOBS=3 RUST_TEST_THREADS=2 python3 tools/pr_ready.py --base dcb5252ee02b3891fcf3151ee43a3a77343b5ddf"
+  ],
+  "cwd": ".",
+  "nonce": "66d79a2adda9b717e759a566c0bb8098"
+}
