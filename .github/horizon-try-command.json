@@ -1,0 +1,9 @@
+{
+  "argv": [
+    "bash",
+    "-c",
+    "python3 tools/pr_ready.py; a=$?; python3 tools/check_mod_api_unchanged.py --allow-added; b=$?; exit $((a||b))"
+  ],
+  "cwd": ".",
+  "nonce": "0f16d73cf048b1c9e4a694802d6f06da"
+}
