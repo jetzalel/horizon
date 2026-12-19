@@ -1,0 +1,9 @@
+{
+  "argv": [
+    "bash",
+    "-c",
+    "python3 tools/pr_ready.py; a=$?; python3 tools/check_mod_api_unchanged.py --allow-added; b=$?; cargo test --workspace --locked -j 2 --no-fail-fast; c=$?; echo \"pr_ready=$a mod_api=$b tests=$c\"; exit $((a||b||c))"
+  ],
+  "cwd": ".",
+  "nonce": "cccda646a3e481e17e843115580a38f0"
+}
