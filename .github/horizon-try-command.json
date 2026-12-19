@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "cargo",
+    "test",
+    "-p",
+    "horizon-client-lib",
+    "--locked",
+    "-j",
+    "2",
+    "net::tests"
+  ],
+  "cwd": ".",
+  "nonce": "d2e006d967fa7f5af374d3eb9b7cf643"
+}
