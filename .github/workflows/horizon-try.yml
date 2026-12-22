@@ -1,0 +1,83 @@
+name: horizon-try
+on:
+  push:
+    branches:
+      - 'try/**'
+permissions:
+  contents: read
+env:
+  HORIZON_TELEMETRY_URL: "off"
+  CARGO_INCREMENTAL: "0"
+  CARGO_PROFILE_DEV_DEBUG: "0"
+  CARGO_PROFILE_TEST_DEBUG: "0"
+  CARGO_TERM_COLOR: never
+  WGPU_BACKEND: dx12
+  CARGO_BUILD_JOBS: "3"
+  RUST_TEST_THREADS: "2"
+jobs:
+  try:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+      - name: Save command and restore user tree
+        shell: bash
+        run: |
+          cp .github/horizon-try-command.json "$RUNNER_TEMP/horizon-try-command.json"
+          git reset --hard HEAD~1
+      - name: Install system dependencies
+        shell: bash
+        run: |
+          sudo apt-get update -o Acquire::Languages=none \
+            -o Acquire::IndexTargets::deb::DEP-11::DefaultEnabled=false \
+            -o Acquire::IndexTargets::deb::CNF::DefaultEnabled=false \
+            -o Acquire::IndexTargets::deb-src::Sources::DefaultEnabled=false
+          sudo apt-get install -y --no-install-recommends -o Dpkg::Use-Pty=false libasound2-dev libudev-dev \
+            libxkbcommon-x11-dev libwayland-dev libx11-xcb-dev libfontconfig-dev libvulkan-dev
+      - name: Add swap
+        shell: bash
+        run: |
+          sudo fallocate -l 16G /mnt/hz-swap && sudo chmod 600 /mnt/hz-swap
+          sudo mkswap /mnt/hz-swap && sudo swapon /mnt/hz-swap
+      - name: Set up Rust toolchain
+        shell: bash
+        run: |
+          if [ -f tools/ci/rust-version ]; then
+            v="$(cat tools/ci/rust-version)"
+            rustup toolchain install "$v" --profile minimal --component rustfmt --component clippy
+            rustup default "$v"
+          elif [ -f rust-toolchain.toml ] || [ -f rust-toolchain ]; then
+            rustup show active-toolchain
+            rustup component add rustfmt clippy
+          else
+            rustup toolchain install stable --profile minimal --component rustfmt --component clippy
+            rustup default stable
+          fi
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          shared-key: horizon-try-linux
+          cache-on-failure: true
+      - name: Run command
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, os, pathlib, subprocess, sys
+          cfg = json.loads(pathlib.Path(os.environ['RUNNER_TEMP'], 'horizon-try-command.json').read_text())
+          cwd = pathlib.Path(cfg['cwd'])
+          print('Running:', cfg['argv'], 'in', cwd, flush=True)
+          # Upstream's own name, as its tests expect; the fork's makes one signature test fail.
+          env = dict(os.environ, GITHUB_REPOSITORY='horizon-rust/horizon')
+          rc = subprocess.run(cfg['argv'], cwd=cwd, env=env).returncode
+          sys.exit(rc)
+          PY
+      - name: Disk usage
+        if: always()
+        shell: bash
+        run: df -h
