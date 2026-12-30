@@ -1,0 +1,21 @@
+[t0 303.96] screen_closing(onboarding, menu None): cursor [0.0, 0.0]
+== a menu opened from play
+[t0 314.89] screen_init_post: cursor [213.5, 120.0], set_pointer(None) -> None
+[t0 314.89] frame 1 drawn with the mouse at [213.5, 120.0]
+[t0 314.96] frame 2 drawn with the mouse at [213.5, 120.0]
+== the pointer moved to an empty spot
+[t0 320.13] frame 70 drawn with the mouse at [130.0, 60.0]
+== replaced by another menu, no close
+== close and open in one write
+[t0 329.76] screen_opening: set_pointer -> true
+[t0 329.76] screen_closing(inventory, menu None): cursor [130.0, 60.0]
+[t0 329.76] screen_opening: set_pointer -> false
+[t0 329.76] frame 199 drawn with the mouse at [213.5, 120.0]
+[t0 334.87] frame 265 drawn with the mouse at [130.0, 60.0]
+== close, then open 0.1 s later
+[t0 337.02] screen_opening: set_pointer -> true
+[t0 337.02] screen_closing(inventory, menu None): cursor [130.0, 60.0]
+[t0 337.10] screen_opening: set_pointer -> false
+[t0 337.10] screen_init_post: cursor [213.5, 120.0], set_pointer(Some([130.0, 60.0])) -> Some(true)
+[t0 337.10] frame 1 drawn with the mouse at [213.5, 120.0]
+[t0 337.16] frame 2 drawn with the mouse at [130.10156, 60.0]

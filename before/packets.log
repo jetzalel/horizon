@@ -1,0 +1,12 @@
+-- play
+proxy -> open 1 First
+proxy: wrote 12 bytes
+proxy -> open 2 Second
+proxy: wrote 13 bytes
+proxy -> close 2
+proxy -> open 3 Third
+proxy: wrote 15 bytes
+proxy -> close 3
+proxy: wrote 3 bytes
+proxy -> open 4 Fourth
+proxy: wrote 13 bytes
