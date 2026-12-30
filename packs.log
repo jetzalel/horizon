@@ -1,0 +1,41 @@
+#### 1-game
+== mode: game
+server -> push 00aa (configuration)
+client -> 00aa accepted (configuration)
+client -> 00aa downloaded (configuration)
+client -> 00aa successfully_loaded (configuration)
+-- play
+#### 2-noshaders
+== mode: noshaders
+server -> push 00aa (configuration)
+client -> 00aa accepted (configuration)
+client -> 00aa downloaded (configuration)
+client -> 00aa successfully_loaded (configuration)
+-- play
+#### 3-skip
+== mode: skip
+server -> push 00aa (configuration)
+client -> 00aa declined (configuration)
+-- play
+proxy -> push 00bb required=1
+client -> 00bb accepted (play)
+client -> 00bb downloaded (play)
+client -> 00bb successfully_loaded (play)
+proxy -> push 00bb required=0
+client -> 00bb accepted (play)
+client -> 00bb downloaded (play)
+client -> 00bb successfully_loaded (play)
+#### 4-pop
+== mode: game
+server -> push 00aa (configuration)
+client -> 00aa accepted (configuration)
+client -> 00aa downloaded (configuration)
+client -> 00aa successfully_loaded (configuration)
+-- play
+== mode: skip
+proxy -> push 00cc required=0
+client -> 00cc declined (play)
+== mode: keep
+proxy -> pop 00aa
+== mode: game
+proxy -> pop 00aa
