@@ -1,0 +1,1 @@
+{"chat":["Player99544 has the following entity data: {head: {components: {\"minecraft:dyed_color\": 1052688}, count: 1, id: \"minecraft:leather_helmet\"}, feet: {count: 1, id: \"minecraft:iron_boots\"}, chest: {count: 1, id: \"minecraft:iron_chestplate\"}, legs: {count: 1, id: \"minecraft:iron_leggings\"}}"],"ok":true}

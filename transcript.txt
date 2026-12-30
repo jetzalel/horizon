@@ -1,0 +1,28 @@
+{"chat":["Set minecraft:overworld to time marker minecraft:noon"],"ok":true}
+{"chat":["Set the weather to clear"],"ok":true}
+{"chat":["The difficulty did not change; it is already set to Normal"],"ok":true}
+{"chat":["Teleported Player99544 to 0.500000, 150.000000, 0.500000"],"ok":true}
+{"ok":true,"ticks":234}
+{"chat":["Successfully filled 357 block(s)"],"ok":true}
+{"chat":["Teleported Player99544 to 0.500000, 150.000000, 0.500000"],"ok":true}
+{"ok":true,"ticks":282}
+{"chat":["Replaced 1 slot(s) on Player99544 with [Leather Cap]"],"ok":true}
+{"chat":["Replaced 1 slot(s) on Player99544 with [Iron Chestplate]"],"ok":true}
+{"chat":["Replaced 1 slot(s) on Player99544 with [Iron Leggings]"],"ok":true}
+{"chat":["Replaced 1 slot(s) on Player99544 with [Iron Boots]"],"ok":true}
+{"chat":["Summoned new Armor Stand"],"ok":true}
+{"chat":["Summoned new Zombie"],"ok":true}
+{"ok":true,"ticks":400}
+{"ok":true,"ticks":443}
+{"height":720,"ok":true,"width":1280}
+{"chat":[],"ok":true}
+{"ok":true,"ticks":497}
+{"height":720,"ok":true,"width":1280}
+{"chat":["Teleported Player99544 to 0.500000, 150.000000, 0.500000"],"ok":true}
+{"chat":[],"ok":true}
+{"ok":true,"ticks":550}
+{"height":720,"ok":true,"width":1280}
+{"chat":[],"ok":true}
+{"ok":true,"ticks":597}
+{"height":720,"ok":true,"width":1280}
+{"ok":true}
