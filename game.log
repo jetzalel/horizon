@@ -1,0 +1,100 @@
+[20:37:02] [Render thread/INFO]: Horizon 0.1.0
+[20:37:02] [Render thread/INFO]: Horizon: starting the tick's helper threads
+[20:37:02] [Render thread/INFO]: Horizon: content from 1 mod(s) in /tmp/claude-0/-home-user-horizon-skyblock/167fb544-87e1-5e62-b034-8da525854071/scratchpad/run.eZNm/g/.horizon-cache/mod-content/e5afa18caf01ff32
+[20:37:02] [Render thread/WARN]: Horizon: ignoring minecraft:ambient_entity_effect: no such vanilla particle in this version
+[20:37:05] [Render thread/INFO]: Horizon: HUD atlas packing: 4723 images in 4532 places (191 repeats share one)
+[20:37:06] [load-render/INFO]: Horizon: block sprites: 1323 layers at 64 px (largest 64 px, budget 256 MiB)
+[20:37:07] [load-light/INFO]: light tables: 1 of 4096 cell configurations
+[20:37:07] [load-light/INFO]: light tables: 54 of 4096 cell configurations
+[20:37:07] [Render thread/INFO]: load core tables: 5.18s
+[20:37:08] [Render thread/INFO]: load pack tables: 5.89s
+[20:37:09] [load-items/INFO]: load items: 7.08s
+[20:37:09] [Render thread/INFO]: Horizon: resources loaded in 7.5s; 37840 block states, 1686 items, 68 biomes; 3 worker threads
+[20:37:09] [Render thread/WARN]: Horizon: no sounds in the active resources; prepare the game again in the launcher (or run horizon-prepare sounds)
+[20:37:09] [Render thread/WARN]: Horizon: no sound: audio off: HORIZON_NO_AUDIO is set
+[20:37:10] [Render thread/INFO]: Horizon: control socket /tmp/hp.dxw0/c.sock
+[20:37:10] [Render thread/INFO]: Horizon renderer: asking Vulkan for a graphics device
+[20:37:10] [Render thread/WARN]: Horizon renderer: Vulkan has no conformant adapter (Vulkan: only a software adapter (llvmpipe (LLVM 20.1.2, 256 bits))); asking again for the ones wgpu hides as non-conformant
+[20:37:10] [Render thread/WARN]: Horizon renderer: trying OpenGL (Vulkan: only a software adapter (llvmpipe (LLVM 20.1.2, 256 bits)))
+[20:37:10] [Render thread/ERROR]: [wgpu_hal::gles::egl] EGL 'eglCreateContext' code 0x3009: dri2_create_context
+[20:37:10] [Render thread/ERROR]: [wgpu_hal::gles::egl] EGL 'eglCreateContext' code 0x3009: dri2_create_context
+[20:37:10] [Render thread/ERROR]: [wgpu_hal::gles::egl] EGL 'eglCreateContext' code 0x3009: dri2_create_context
+[20:37:10] [Render thread/WARN]: Horizon renderer: OpenGL has no conformant adapter (OpenGL: only a software adapter (llvmpipe (LLVM 20.1.2, 256 bits))); asking again for the ones wgpu hides as non-conformant
+[20:37:10] [Render thread/ERROR]: [wgpu_hal::gles::egl] EGL 'eglCreateContext' code 0x3009: dri2_create_context
+[20:37:10] [Render thread/ERROR]: [wgpu_hal::gles::egl] EGL 'eglCreateContext' code 0x3009: dri2_create_context
+[20:37:10] [Render thread/ERROR]: [wgpu_hal::gles::egl] EGL 'eglCreateContext' code 0x3009: dri2_create_context
+[20:37:10] [Render thread/INFO]: Horizon renderer: asking Vulkan for a graphics device
+[20:37:10] [Render thread/INFO]: Horizon renderer: llvmpipe (LLVM 20.1.2, 256 bits) (Vulkan, Cpu)
+[20:37:10] [Render thread/WARN]: Horizon renderer: mesh shaders requested (Auto), but llvmpipe (LLVM 20.1.2, 256 bits) on Vulkan cannot use EXPERIMENTAL_MESH_SHADER (Software); staying on MDI
+[20:37:10] [Render thread/INFO]: Horizon renderer: requesting the device (driver llvmpipe Mesa 25.2.8-0ubuntu0.24.04.5 (LLVM 20.1.2)) with features [SHADER_FLOAT32_ATOMIC | TEXTURE_FORMAT_16BIT_NORM | TEXTURE_ADAPTER_SPECIFIC_FORMAT_FEATURES | PIPELINE_STATISTICS_QUERY | TIMESTAMP_QUERY_INSIDE_ENCODERS | TIMESTAMP_QUERY_INSIDE_PASSES | MAPPABLE_PRIMARY_BUFFERS | MULTI_DRAW_INDIRECT_COUNT | VERTEX_WRITABLE_STORAGE | CLEAR_TEXTURE | TEXTURE_ATOMIC | SHADER_EARLY_DEPTH_TEST | SUBGROUP | PIPELINE_CACHE | TIMESTAMP_QUERY | INDIRECT_FIRST_INSTANCE | RG11B10UFLOAT_RENDERABLE | FLOAT32_FILTERABLE | FLOAT32_BLENDABLE | TEXTURE_COMPONENT_SWIZZLE] and the adapter's limits (buffers up to 2147483647 bytes, storage bindings up to 134217728 bytes, 2048 texture layers)
+[20:37:10] [Render thread/WARN]: Horizon renderer: the chosen graphics API gave no GPU (No Vulkan or OpenGL graphics driver found: Horizon needs the Vulkan loader (libvulkan.so.1) and a Vulkan driver for your GPU (Mesa's, or NVIDIA's), or OpenGL through EGL (Vulkan: only a software adapter (llvmpipe (LLVM 20.1.2, 256 bits)); OpenGL: only a software adapter (llvmpipe (LLVM 20.1.2, 256 bits)))); rendering on the CPU, which is slow
+[20:37:10] [Render thread/INFO]: Horizon renderer: creating the pipelines
+[20:37:10] [horizon-worker-pipeline/WARN]: [wgpu_core::validation] Vertex shader with entry point vs_sky outputs a @builtin(position) without the @invariant attribute and is used in a pipeline with Equal. On some machines, this can cause bad artifacting as Equal assumes the values output from the vertex shader exactly match the value in the depth buffer. The @invariant attribute on the @builtin(position) vertex output ensures that the exact same pixel depths are used every render.
+[20:37:10] [horizon-worker-pipeline/WARN]: [wgpu_core::validation] Vertex shader with entry point vs_sunrise_depth outputs a @builtin(position) without the @invariant attribute and is used in a pipeline with Equal. On some machines, this can cause bad artifacting as Equal assumes the values output from the vertex shader exactly match the value in the depth buffer. The @invariant attribute on the @builtin(position) vertex output ensures that the exact same pixel depths are used every render.
+[20:37:10] [horizon-worker-pipeline/WARN]: [wgpu_core::validation] Vertex shader with entry point vs_sky outputs a @builtin(position) without the @invariant attribute and is used in a pipeline with Equal. On some machines, this can cause bad artifacting as Equal assumes the values output from the vertex shader exactly match the value in the depth buffer. The @invariant attribute on the @builtin(position) vertex output ensures that the exact same pixel depths are used every render.
+[20:37:11] [horizon-worker-pipeline/WARN]: [wgpu_core::validation] Vertex shader with entry point vs_stars outputs a @builtin(position) without the @invariant attribute and is used in a pipeline with Equal. On some machines, this can cause bad artifacting as Equal assumes the values output from the vertex shader exactly match the value in the depth buffer. The @invariant attribute on the @builtin(position) vertex output ensures that the exact same pixel depths are used every render.
+[20:37:11] [horizon-worker-pipeline/WARN]: [wgpu_core::validation] Vertex shader with entry point vs_sky outputs a @builtin(position) without the @invariant attribute and is used in a pipeline with Equal. On some machines, this can cause bad artifacting as Equal assumes the values output from the vertex shader exactly match the value in the depth buffer. The @invariant attribute on the @builtin(position) vertex output ensures that the exact same pixel depths are used every render.
+[20:37:11] [Render thread/INFO]: Horizon renderer: pipelines ready (multi-draw on, occlusion culling off, GPU culling unavailable, GPU timer on)
+[20:37:12] [Server thread/INFO]: Starting integrated minecraft server version 26.4.1
+[20:37:12] [Server data preload/INFO]: Horizon: network recipes key: mods=74bae9 features=dae339 packs=d1bdd6 resources=53c6fc defaults=62a0b8 recipes=d6a2b3
+[20:37:12] [Server data preload/INFO]: Horizon: the network recipes are built (0 pack files, inert packs: true)
+[20:37:14] [World data preload/INFO]: Horizon: worldgen data loaded in 7.151582343s
+[20:37:15] [World initialization/INFO]: Horizon: live features ready in 2.762043905s
+[20:37:15] [World data preload/INFO]: Horizon: world data preloaded for the launch's world in 8405 ms
+[20:37:17] [Server thread/INFO]: Selecting global world spawn...
+[20:37:17] [Render thread/INFO]: Controller reader started: 0 connected
+[20:37:17] [Services keys/ERROR]: Horizon: Failed to request Minecraft Services public key
+[20:37:17] [Render thread/INFO]: Horizon renderer: acquiring the first frame
+[20:37:17] [Render thread/INFO]: Horizon renderer: submitting the first frame
+[20:37:17] [Render thread/INFO]: Horizon: first frame after 7292 ms
+[20:37:41] [Render thread/INFO]: [CHAT] chat line 01
+[20:37:41] [Render thread/INFO]: [CHAT] chat line 02
+[20:37:41] [Render thread/INFO]: [CHAT] chat line 03
+[20:37:41] [Render thread/INFO]: [CHAT] chat line 04
+[20:37:41] [Render thread/INFO]: [CHAT] chat line 05
+[20:37:41] [Render thread/INFO]: [CHAT] chat line 06
+[20:37:42] [Render thread/INFO]: [CHAT] chat line 07
+[20:37:42] [Render thread/INFO]: [CHAT] chat line 08
+[20:37:42] [Render thread/INFO]: [CHAT] chat line 09
+[20:37:42] [Render thread/INFO]: [CHAT] chat line 10
+[20:37:42] [Render thread/INFO]: [CHAT] chat line 11
+[20:37:42] [Render thread/INFO]: [CHAT] chat line 12
+[20:37:42] [Render thread/INFO]: [CHAT] chat line 13
+[20:37:42] [Render thread/INFO]: [CHAT] chat line 14
+[20:37:42] [Render thread/INFO]: [CHAT] chat line 15
+[20:37:42] [Render thread/INFO]: [CHAT] chat line 16
+[20:37:42] [Render thread/INFO]: [CHAT] chat line 17
+[20:37:42] [Render thread/INFO]: [CHAT] chat line 18
+[20:37:43] [Render thread/INFO]: [CHAT] chat line 19
+[20:37:43] [Render thread/INFO]: [CHAT] chat line 20
+[20:37:43] [Render thread/INFO]: [CHAT] chat line 21
+[20:37:43] [Render thread/INFO]: [CHAT] chat line 22
+[20:37:43] [Render thread/INFO]: [CHAT] chat line 23
+[20:37:43] [Render thread/INFO]: [CHAT] chat line 24
+[20:37:43] [Render thread/INFO]: [CHAT] chat line 25
+[20:37:43] [Render thread/INFO]: [CHAT] chat line 26
+[20:37:43] [Render thread/INFO]: [CHAT] chat line 27
+[20:37:43] [Render thread/INFO]: [CHAT] chat line 28
+[20:37:43] [Render thread/INFO]: [CHAT] chat line 29
+[20:37:43] [Render thread/INFO]: [CHAT] chat line 30
+[20:37:44] [Render thread/INFO]: [CHAT] chat line 31
+[20:37:44] [Render thread/INFO]: [CHAT] chat line 32
+[20:37:44] [Render thread/INFO]: [CHAT] chat line 33
+[20:37:44] [Render thread/INFO]: [CHAT] chat line 34
+[20:37:44] [Render thread/INFO]: [CHAT] chat line 35
+[20:37:44] [Render thread/INFO]: [CHAT] chat line 36
+[20:37:44] [Render thread/INFO]: [CHAT] chat line 37
+[20:37:44] [Render thread/INFO]: [CHAT] chat line 38
+[20:37:44] [Render thread/INFO]: [CHAT] chat line 39
+[20:37:44] [Render thread/INFO]: [CHAT] chat line 40
+[20:38:01] [Render thread/INFO]: [zz_scroll_proof] scroll proof: scroll_read  -> Some(ClientChatScroll { lines: 0, new_lines: false })
+[20:38:01] [Render thread/INFO]: [zz_scroll_proof] scroll proof: peek_on Ok(()) -> Some(ClientChatScroll { lines: 0, new_lines: false })
+[20:38:02] [Render thread/INFO]: [zz_scroll_proof] scroll proof: scroll_read  -> Some(ClientChatScroll { lines: 0, new_lines: false })
+[20:38:03] [Render thread/INFO]: [zz_scroll_proof] scroll proof: scroll_up Ok(()) -> Some(ClientChatScroll { lines: 12, new_lines: false })
+[20:38:04] [Render thread/INFO]: [zz_scroll_proof] scroll proof: scroll_read  -> Some(ClientChatScroll { lines: 12, new_lines: false })
+[20:38:04] [Render thread/INFO]: [zz_scroll_proof] scroll proof: scroll_top Ok(()) -> Some(ClientChatScroll { lines: 20, new_lines: false })
+[20:38:05] [Render thread/INFO]: [zz_scroll_proof] scroll proof: scroll_read  -> Some(ClientChatScroll { lines: 20, new_lines: false })
+[20:38:06] [Render thread/INFO]: [CHAT] a new line while scrolled up
+[20:38:07] [Render thread/INFO]: [zz_scroll_proof] scroll proof: scroll_read  -> Some(ClientChatScroll { lines: 20, new_lines: true })
+[20:38:07] [Render thread/INFO]: [zz_scroll_proof] scroll proof: peek_off Ok(()) -> Some(ClientChatScroll { lines: 0, new_lines: false })
+[20:38:08] [Render thread/INFO]: [zz_scroll_proof] scroll proof: scroll_read  -> Some(ClientChatScroll { lines: 0, new_lines: false })
